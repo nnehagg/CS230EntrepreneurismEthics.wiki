@@ -1,6 +1,5 @@
 # longterm 
 > blahblah
 
-# ethics
-> janifnaji
-
+## OKR1
+### blahblahblah
