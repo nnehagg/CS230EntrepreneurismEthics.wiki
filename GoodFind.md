@@ -1,2 +1,5 @@
 # longterm 
 > blahblah
+
+# ethics
+> janifnaji
