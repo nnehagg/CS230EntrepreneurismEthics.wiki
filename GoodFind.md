@@ -1,4 +1,8 @@
 # Ethical Business Plan
+## 1.A. Company Name
+>GoodFind
+
+## 1.B. Long-Term Vision Statement -
 >GoodFind’s primary **goal** is to encourage people to shop with more consciousness towards the environment by showing them how accessible sustainable shopping can be. Our website will give online-shoppers a chance to choose from a variety of cosmetics and clothing brands that are environmentally conscious, cruelty-free, and sweatshop-free. We intend on making the website secure and very user-friendly across both desktop and mobile devices in order to encourage people to turn to GoodFind for their online shopping needs. With how frequently people shop online in the recent decade, the **idea** of GoodFind came into fruition as a way to reduce the damages done by digital shopping. 
 
 >We understand that it would be a big ask to simply have people stop shopping online, but many people have been striving to become more sustainable in recent years. GoodFind wishes to encourage this change by providing the general public with a more conscious redirection from their usual shopping practices. GoodFind’s **purpose** is to show the general public that something as convenient as online shopping can become both ethical while remaining accessible. If people are able to see how easy it is to shop sustainably, we hope that these shopping practices become mainstream and encourage other companies to change their production methods. 
@@ -37,3 +41,5 @@ To mitigate ethical risks, GoodFind will implement technical and organizational 
 > The ethical safe guards we will put in place for these issues are: We all will educate ourselves on the ethical clothing field and be ready with lawyers if any legal trouble arises. We will make sure our application takes in very barebone user data such as username, password, and site analytics with any private data collected being disposed of. Every brand on our site will have a 0-100% ethicality score with data to allow users to find out which brands are right for them. Lastly will make sure that our NGOs are properly certified and that there would be heavy consequences if any NGO decided to commit malpractice.
 
 # Cultural Policy
+
+# Ethics Policy 
