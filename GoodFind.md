@@ -58,6 +58,9 @@ Through these safeguards, GoodFind reflects a consistent commitment to the ethic
 >
 
 # Cultural Policy
+## 2.A. Core Values
+## 2.B. Motivation 
+## 2.C. Summary
 
 # Ethics Policy
 ## 3.A. Core Items:
