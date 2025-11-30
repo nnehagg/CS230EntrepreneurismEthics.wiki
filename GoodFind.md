@@ -1,3 +1,4 @@
+Neha Giri, Elvis Ruan Qiu, and Oliver Simon
 # Ethical Business Plan
 ## 1.A. Company Name
 GoodFind
