@@ -20,7 +20,8 @@ Our customers would primarily be young to middle-aged women in the middle class 
 
 **1.C.1.2 OKR 1 Metric(s) with Experiment(s)**
 > Our first key result is having a large majority of our website be genuine, sustainable brands. This could be measured through a quarterly inspection of 100 brands on our website. The brands would be selected at random and then our quality assurance specialists would make sure that their FTC certification (or any other official environmental certification) still holds validity. The brands that do not meet requirements anymore will be removed from the site immediately. If the amount of brands who have remained dependable continues to be in the majority, the year-end tests should have at least 85% of the brands being sustainable. 
-Our second key result is to reduce the carbon footprint and energy consumption caused by our website. This is a goal where the performance of our website developers is critical. The developers can switch our website host to a green provider. Also, designing the website to be simple and concise will help with the load that it burdens 
+
+> Our second key result is to reduce the carbon footprint and energy consumption caused by our website. This is a goal where the performance of our website developers is critical. The developers can switch our website host to a green provider and design the website to be simple and concise while keeping it friendly to users. When a website is not heavily complex, it reduces the amount of carbon and energy it burns. Keeping track of the burdens caused by our website on a monthly basis with a carbon and energy detector would be ideal. By the end of the year we hope to continuously reduce the consumption by 35%. Since a little bit of carbon and energy consumption is inevitable, GoodFind will allocate some of their earnings to donate to clean energy, carbon reduction, and reforestation projects.
 
 **1.C.1.3 OKR 1 Ethical Impact(s)/Issues(s)**
 > A major issue a website like this can have is the risk of greenwashing. A brand may claim to be following ethical practices when in reality they are not doing anything of the sort. For example, a brand as big as H&M was trying to mislead consumers by claiming a clothing collection was conscious to the environment when it really was not. This broke trust between the customers and put a stain on the brand while making employees feel bad for having to deceive their consumers.
@@ -31,8 +32,10 @@ Our second key result is to reduce the carbon footprint and energy consumption c
 | Partner Brands | Medium | Low | Medium | Low |
 | GoodFind  Staff | Low | Low | Medium | Low |
 
+> Our customers face the lowest risks on most fronts, with the biggest risk for them being the conflict of interested. We want them to turn to GoodFind for their sustainable shopping needs, but if they are being deceived, they lose their trust in our website and are less likely to choose it as an alternative to regular shopping. The loss of trust from our customers would impact our partner brands negatively for finances and conflicts of interest. If customers lose faith on our website, they will be less inclined to shop on it and lead to less sales. Our GoodFind staff also feels the repercussions of losing trust as the general public had trusted them to make sure greenwashing is kept in control.
+
 **1.C.1.4 OKR 1 Ethical Safeguard**
-> 
+> In order to have an ethical safeguard for this, we want to make sure that the companies we choose to connect our customers to have proper certification from creditable third-party organizations. This would be agencies such as B Corporation, Fair Trade USA, Social Accountability International, and more.
 
 ### OKR2
 **1.C.2.1 OKR 2 Objective and Key Result**
@@ -148,13 +151,16 @@ To ensure transparency and prevent potential conflicts of interest, GoodFind can
 
 # Cultural Policy
 ## 2.A. Core Values:
-> The core values of GoodFind is reflected in being a company that values the environment, transparency, and accessibility. We want to provide conscious consumers  with a reliable website that gives them more ethical shopping brands without getting overwhelmed. Customers will no longer need to do extensive research on their own and are inclined to shop more sustainably when they are handed the reliable options. We aim to prove that ethical and sustainable shopping does not have to be complicated, expensive, or exclusive. This is why our company makes a point to put brands on our website that have been thoroughly verified to be ethical. We strive to clearly communicate how products are sourced, how companies operate, and how their practices impact the environment and workers. We hope that even without having to state it, our dedication to the environment and sustainability is very clear.
+
+The core values of GoodFind is reflected in being a company that values the environment, transparency, and accessibility. We want to provide conscious consumers  with a reliable website that gives them more ethical shopping brands without getting overwhelmed. Customers will no longer need to do extensive research on their own and are inclined to shop more sustainably when they are handed the reliable options. We aim to prove that ethical and sustainable shopping does not have to be complicated, expensive, or exclusive. This is why our company makes a point to put brands on our website that have been thoroughly verified to be ethical. We strive to clearly communicate how products are sourced, how companies operate, and how their practices impact the environment and workers. We hope that even without having to state it, our dedication to the environment and sustainability is very clear.
 
 ## 2.B. Motivation: 
-> We love the idea of being able to empower people into making a positive change through something as common as everyday shopping. We love knowing that giving consumers the chance to choose from a sustainable, cruelty-free brand can create a larger and positive impact over time. We love that placing smaller creators on our website can allow them to get customers and be rewarded for their ethical practices. However, we also hold a few fears about how our mission might impact in a negative way. One of our big worries is greenwashing, where a company may claim that they are ethical when their actual practices are anything but that. We already plan to do extensive research in order to avoid that, but we worry about the few that may slip through. We fear that this may lead to losing consumer trust and encouraging them to go back to older shopping habits.
+
+We love the idea of being able to empower people into making a positive change through something as common as everyday shopping. We love knowing that giving consumers the chance to choose from a sustainable, cruelty-free brand can create a larger and positive impact over time. We love that placing smaller creators on our website can allow them to get customers and be rewarded for their ethical practices. However, we also hold a few fears about how our mission might impact in a negative way. One of our big worries is greenwashing, where a company may claim that they are ethical when their actual practices are anything but that. We already plan to do extensive research in order to avoid that, but we worry about the few that may slip through. We fear that this may lead to losing consumer trust and encouraging them to go back to older shopping habits.
 
 ## 2.C. Summary:
-> Ethical, Accessible, Sustainable, Trustworthy, Empowering, Impact-Driven
+
+Ethical, Accessible, Sustainable, Trustworthy, Empowering, Impact-Driven
 
 # Ethics Policy
 ## 3.A. Core Items:
