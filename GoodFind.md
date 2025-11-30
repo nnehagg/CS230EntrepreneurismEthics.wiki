@@ -23,10 +23,16 @@ Our customers would primarily be young to middle-aged women in the middle class 
 Our second key result is to reduce the carbon footprint and energy consumption caused by our website. This is a goal where the performance of our website developers is critical. The developers can switch our website host to a green provider. Also, designing the website to be simple and concise will help with the load that it burdens 
 
 **1.C.1.3 OKR 1 Ethical Impact(s)/Issues(s)**
-> 
+> A major issue a website like this can have is the risk of greenwashing. A brand may claim to be following ethical practices when in reality they are not doing anything of the sort. For example, a brand as big as H&M was trying to mislead consumers by claiming a clothing collection was conscious to the environment when it really was not. This broke trust between the customers and put a stain on the brand while making employees feel bad for having to deceive their consumers.
+
+| Stakeholders | Financial Risk | Privacy Risk | Conflicting Interest | Violation of Rights |
+| :------- | :------: | -------: | :------: | -------: |
+| Customers | Low | Low | Medium | Low |
+| Partner Brands | Medium | Low | Medium | Low |
+| GoodFind  Staff | Low | Low | Medium | Low |
 
 **1.C.1.4 OKR 1 Ethical Safeguard**
->
+> 
 
 ### OKR2
 **1.C.2.1 OKR 2 Objective and Key Result**
@@ -43,7 +49,22 @@ The NGOs will be evaluated through co-hosted campaigns that tracks metrics such 
 > All together these experiments and metrics can ensure GoodFind’s progress and impact as these can be verified through quantifiable data and help us keep track of any the state of the company and any improvements while also ensuring transparency and accountability.
 
 **1.C.2.3 OKR 2 Ethical Impact(s)/Issues(s)**
->
+> In GoodFind we take a strong consideration of many of the concerns that surround data privacy, transparency, and conflicting interests. The platform collects data from the user in order to perform personalized recommendation and stores documents from other companies. Even though those are useful practices they tend to generate concerns about data access and misuse of sensitive information. For example, if government entities or third parties were to request access to private user data, we would face the same ethical dilemma that Apple encountered during the FBI vs Apple case. Where the FBI demanded Apple to unlock an iPhone that belonged to a criminal, and Apple refused arguing that doing so would compromise the privacy of all users. Similarly, GoodFind must find a balance between ethical obligations and protection of sensitive data. According to the ACM code of ethics (Principle 1.6: Respect Privacy) computing professionals must only collect and share personal information with consent and safeguard it against unauthorized access, with this in mind, GoodFind’s operations should maintain user trust and honesty, and prevail a strong data protection policy.
+
+| Stakeholders | Financial Risk | Privacy Risk | Conflicting Interest | Violation of Rights |
+| :------- | :------: | -------: | :------: | -------: |
+| Consumers | Low | High | Medium | Medium|
+| Company | Medium | Medium | High | Low |
+| Ethical Brands | Medium | Low | Medium | Low |
+| NGOs | Low | Low | Medium | Low |
+
+> Consumers/users: Consumers do not directly spend money to use GoodFind so there is a low financial risk. Their main concern relates to privacy. Since the platform tracks searchers, preferences and feedback, any data misuse violates their privacy rights. They also face a potential conflict of interest if certain brands offer paid promotions, affecting their choice. To minimize this GoodFind must communicate the data collection policy and ensure an unbiased and transparent listing.
+
+> Company: A medium financial risk means there are some factors that can put the company at a financial risk such as partnerships, ethical verifications and legal compliance, but nothing unavoidable and preventable. Privacy risk is set to medium as we are the medium that handles both consumer and partner data, things that could be affected by internal or external breaches or ethical challenges. Conflicting with interest risk is high as the main risk lies in balancing profits and ethics, as some partners might create conflicts in order to gain more visibility, troubling our mission of offering transparency and unbiased listing. Violating the rights risk remains low as long as ethical guidelines are strictly followed and policies are in place.
+
+> Ethical Brands: As brands depend on GoodFind to gain visibility and income, if the platform is compromised or biased it could affect smaller or/and genuine ethical brands giving it a medium financial risk, their privacy risk is  low as these brands provide, if not only, mostly business related information and not personal. Their conflicting interest risk is medium as some brands might attempt to exaggerate some claims or imply more favorable conditions, creating a conflict between honesty and ethical standards. Their risk of violation of rights is low as this is something that could directly affect the brand and since brands agree voluntarily to submit their data their risk is minimal as GoodFind handles that data responsibly.
+
+> NGOs: NGOs are usually non-profit collaborators and they don’t depend financially on GoodFind, so their financial risk is low. Their privacy risk is low because they handle data that is not personally sensitive and most of their operations follow open transparency principles. Their interest could be at a medium risk as there might be some tension between associated brands or/and GoodFind as those could engage into practices not suited for the NGOs, as they ought to maintain partiality and reputation.
 
 **1.C.2.4 OKR 2 Ethical Safeguard**
 > Our ethical impacts surround concerns mostly related to financial risks, privacy risks, and conflicting interest, knowing this GoodFind ought to implement a combination of technical, organizational and ethical designed safeguards. These will ensure that our stakeholders can benefit from a secure, transparent, and trustworthy platform, where both user and brand data are protected and managed responsibly. Aligning with the ACM Code Principles 1.3 (Be honest and trustworthy) and 1.6 (Respect privacy).
@@ -74,7 +95,12 @@ To measure awareness and engagement GoodFind will track the number of unique use
 **1.C.3.3 OKR 3 Ethical Impact(s)/Issues(s)**
 > In GoodFind we take a strong consideration of many of the concerns that surround data privacy, transparency, and conflicting interests. The platform collects data from the user in order to perform personalized recommendation and stores documents from other companies. Even though those are useful practices they tend to generate concerns about data access and misuse of sensitive information. For example, if government entities or third parties were to request access to private user data, we would face the same ethical dilemma that Apple encountered during the FBI vs Apple case. Where the FBI demanded Apple to unlock an iPhone that belonged to a criminal, and Apple refused arguing that doing so would compromise the privacy of all users. Similarly, GoodFind must find a balance between ethical obligations and protection of sensitive data. According to the ACM code of ethics (Principle 1.6: Respect Privacy) computing professionals must only collect and share personal information with consent and safeguard it against unauthorized access, with this in mind, GoodFind’s operations should maintain user trust and honesty, and prevail a strong data protection policy.
 
-> table
+| Stakeholders | Financial Risk | Privacy Risk | Conflicting Interest | Violation of Rights |
+| :------- | :------: | -------: | :------: | -------: |
+| Consumers | Low | High | Medium | Medium|
+| Company | Medium | Medium | High | Low |
+| Ethical Brands | Medium | Low | Medium | Low |
+| NGOs | Low | Low | Medium | Low |
 
 > Consumers/users: Consumers do not directly spend money to use GoodFind so there is a low financial risk. Their main concern relates to privacy. Since the platform tracks searchers, preferences and feedback, any data misuse violates their privacy rights. They also face a potential conflict of interest if certain brands offer paid promotions, affecting their choice. To minimize this GoodFind must communicate the data collection policy and ensure an unbiased and transparent listing.
 
@@ -101,9 +127,14 @@ These mechanisms will be implemented as key information that will be displayed f
 
 
 # Cultural Policy
-## 2.A. Core Values
-## 2.B. Motivation 
-## 2.C. Summary
+## 2.A. Core Values:
+> The core values of GoodFind is reflected in being a company that values the environment, transparency, and accessibility. We want to provide conscious consumers  with a reliable website that gives them more ethical shopping brands without getting overwhelmed. Customers will no longer need to do extensive research on their own and are inclined to shop more sustainably when they are handed the reliable options. We aim to prove that ethical and sustainable shopping does not have to be complicated, expensive, or exclusive. This is why our company makes a point to put brands on our website that have been thoroughly verified to be ethical. We strive to clearly communicate how products are sourced, how companies operate, and how their practices impact the environment and workers.
+
+## 2.B. Motivation: 
+> 
+
+## 2.C. Summary:
+> Ethical, Accessible, Sustainable, Trustworthy, Empowering, Impact-Driven
 
 # Ethics Policy
 ## 3.A. Core Items:
