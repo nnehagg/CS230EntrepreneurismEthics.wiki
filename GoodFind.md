@@ -190,3 +190,24 @@ Tristan Harris is the co-founder of the Center for Humane Technology and a promi
 3. Kate Kaye, Expert in Data Privacy & Digital Accountability:
 Kate Kaye is a journalist and researcher specializing in data governance, consumer privacy, and surveillance technology. Her work addresses how companies handle digital information and the ethical implications of data monetization. GoodFind selected her because of her deep understanding of privacy legislation, transparency infrastructures, and accountability systems. Her presence on the board ensures that GoodFind’s data-collection policies meet high ethical standards and avoid the privacy controversies common in commercial platforms.
 
+# References: 
+[1] Her Campus Media. Millennial & Gen Z Women Seriously Care About Sustainability. 2019 https://www.hercampusmedia.com/blog/2019/4/10/millennial-amp-gen-z-women-seriously-care-about-sustainability 
+
+[2] Opefir Agency. H&M’s Greenwashing Controversy: How Ethical Fashion Brands Are Fighting Back. 2023 
+https://www.opefir.agency/post/h-m-s-greenwashing-controversy-how-ethical-fashion-brands-are-fighting-back 
+
+[3] Association for Computing Machinery (ACM). ACM Code of Ethics and Professional Conduct. 2018  https://www.acm.org/code-of-ethics 
+
+[4] ACM. 2018. ACM Code of Ethics and Professional Conduct. Association for Computing Machinery. Retrieved October 2025 from https://www.acm.org/code-of-ethics
+
+[5] Federal Trade Commission (FTC). 2024. Privacy and Data Security: Protecting Consumer Information. Retrieved October 2025 from https://www.ftc.gov/business-guidance/privacy-security
+
+[6] International Association of Privacy Professionals (IAPP). 2024. Privacy and Data Protection in the United States. Retrieved October 2025 from https://iapp.org/resources/topics/us-privacy/
+
+[7] Electronic Privacy Information Center (EPIC). Apple v. FBI case brief. Retrieved October 2025 from https://epic.org/documents/apple-v-fbi-2/
+
+[8] ‘slave-like’ Conditions at zara supplier (no date) Clean Clothes Campaign. Available at: https://cleanclothes.org/fashions-problems/issues-old/migrants-in-depth/stories/slave-like-conditions-at-zara-supplier (Accessed: 13 October 2025).
+
+[9] Fast fashion at a human cost - Zara fashion retailer chooses sales over ethics. Retrieved from https://impactpolicies.org/news/226/fast-fashion-at-a-human-cost-zara-fashion-retailer-chooses-sales-over-ethics
+
+[10] For 15 years, J.C. (2024) Rainforest Alliance and Hershey sued for falsely claiming Fair Labor and Sustainability, Sierra Club. Available at: https://www.sierraclub.org/sierra/rainforest-alliance-and-hershey-chocolate-sued-falsely-claiming-fair-labor-and-sustainability (Accessed: 13 October 2025). 
