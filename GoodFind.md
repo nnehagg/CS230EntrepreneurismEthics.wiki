@@ -165,7 +165,7 @@ We love the idea of being able to empower people into making a positive change t
 Ethical, Accessible, Sustainable, Trustworthy, Empowering, Impact-Driven
 
 # Ethics Policy
-## 3.A. Core Items
+## 3.A. Core Items:
 GoodFind’s ethics policy is built on principles of transparency, fairness, privacy protection, and responsible technological development. These core items ensure that the platform remains trustworthy to consumers, ethical brands, NGOs, and the broader digital ecosystem. Each core item below describes the policy and its meaning within GoodFind’s operations.
 
 1. Transparency in Brand Verification:
@@ -183,7 +183,7 @@ GoodFind maintains an obligation to verify ethical claims made by brands through
 5. Commitment to Responsible Use of Artificial Intelligence:
 Because GoodFind may integrate AI-driven recommendation tools, search filters, and scoring systems, the company commits to responsible AI stewardship. This includes interdisciplinary evaluation, regular fairness testing, and public documentation of how AI systems operate in consumer-facing contexts. Inspired by the AI Now 2018 report, GoodFind emphasizes justice-oriented fairness (not only statistical fairness), labor transparency for AI maintenance, and collaborative oversight with civil-society partners. This ensures that automated systems enhance ethical objectives rather than compromise them.
 
-## 3.B. Board
+## 3.B. Board:
 1. Timnit Gebru is a leading researcher in algorithmic bias, fairness, and responsible AI development. She co-founded the Distributed AI Research Institute (DAIR) and previously co-led Google’s Ethical AI team. Her work focuses on racial bias in AI datasets, transparency in machine-learning development, and the societal impacts of large-scale automated systems. GoodFind selected her because her expertise directly supports our mission to ensure algorithmic fairness and prevent discriminatory recommendation practices. She brings a justice-centered perspective essential for maintaining credibility as an ethical-tech company.
 
 2. Tristan Harris, Technology and Ethical Design Specialist:
