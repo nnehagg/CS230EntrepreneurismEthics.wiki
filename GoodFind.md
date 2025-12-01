@@ -165,7 +165,7 @@ We love the idea of being able to empower people into making a positive change t
 Ethical, Accessible, Sustainable, Trustworthy, Empowering, Impact-Driven
 
 # Ethics Policy
-## 3.A. Core Items:
+## 3.A. Core Items
 GoodFind’s ethics policy is built on principles of transparency, fairness, privacy protection, and responsible technological development. These core items ensure that the platform remains trustworthy to consumers, ethical brands, NGOs, and the broader digital ecosystem. Each core item below describes the policy and its meaning within GoodFind’s operations.
 
 1. Transparency in Brand Verification:
