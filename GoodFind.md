@@ -195,7 +195,7 @@ Kate Kaye is a journalist and researcher specializing in data governance, consum
 # Youtube Video
 Link: https://youtu.be/xGuR3X63a9Y?si=nl8RcdngY_G2c4S- 
 
-# References: 
+# References
 [1] Her Campus Media. Millennial & Gen Z Women Seriously Care About Sustainability. 2019 https://www.hercampusmedia.com/blog/2019/4/10/millennial-amp-gen-z-women-seriously-care-about-sustainability 
 
 [2] Opefir Agency. H&M’s Greenwashing Controversy: How Ethical Fashion Brands Are Fighting Back. 2023 
