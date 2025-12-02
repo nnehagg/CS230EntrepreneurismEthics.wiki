@@ -1,4 +1,4 @@
-Members: Neha Giri, Elvis Ruan Qiu, and Oliver Simon
+Group 6: Neha Giri, Elvis Ruan Qiu, and Oliver Simon
 # Ethical Business Plan
 ## 1.A. Company Name
 GoodFind
@@ -194,7 +194,9 @@ Kate Kaye is a journalist and researcher specializing in data governance, consum
 
 # Youtube Video/PDF
 YouTube Link: https://youtu.be/xGuR3X63a9Y?si=nl8RcdngY_G2c4S- 
-PDF Link:
+
+PDF Link:[Project 4 - Entrepreneurism & Ethics (Group 6).pdf](https://github.com/user-attachments/files/23871754/Project.4.-.Entrepreneurism.Ethics.Group.6.pdf)
+
 
 # References
 [1] Her Campus Media. Millennial & Gen Z Women Seriously Care About Sustainability. 2019 https://www.hercampusmedia.com/blog/2019/4/10/millennial-amp-gen-z-women-seriously-care-about-sustainability 
