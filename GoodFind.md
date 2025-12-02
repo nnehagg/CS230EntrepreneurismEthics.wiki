@@ -192,8 +192,9 @@ Tristan Harris is the co-founder of the Center for Humane Technology and a promi
 3. Kate Kaye, Expert in Data Privacy & Digital Accountability:
 Kate Kaye is a journalist and researcher specializing in data governance, consumer privacy, and surveillance technology. Her work addresses how companies handle digital information and the ethical implications of data monetization. GoodFind selected her because of her deep understanding of privacy legislation, transparency infrastructures, and accountability systems. Her presence on the board ensures that GoodFind’s data-collection policies meet high ethical standards and avoid the privacy controversies common in commercial platforms.
 
-# Youtube Video
-Link: https://youtu.be/xGuR3X63a9Y?si=nl8RcdngY_G2c4S- 
+# Youtube Video/PDF
+YouTube Link: https://youtu.be/xGuR3X63a9Y?si=nl8RcdngY_G2c4S- 
+PDF Link:
 
 # References
 [1] Her Campus Media. Millennial & Gen Z Women Seriously Care About Sustainability. 2019 https://www.hercampusmedia.com/blog/2019/4/10/millennial-amp-gen-z-women-seriously-care-about-sustainability 
